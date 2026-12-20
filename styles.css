@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;  
+    font-family: 'Oswald', sans-serif;   
+}
+
+header {
+    display: inline-block;
+    width: calc(100% - 0px);
+    height: auto;
+    background-color: #f8f8f8;
+    text-align: center;
+}   
+#header_title {
+    display: inline-block;
+    font-size: 40px;
+    text-align: center;
+    font-style: bold;
+    font-weight: 700;
+    cursor: pointer;
+}
+#header_title:hover {
+    opacity: 0.5;
+    cursor: pointer;
+}
+nav {
+    font-size: 30px;
+    text-align: center;
+    letter-spacing: 1px;
+    font-weight: 300;
+    word-spacing: 10px;
+    margin-top: 5px;
+}
+a {
+   cursor: pointer;
+}
+
+#login-button {
+    font-size: 30px;
+    text-align: center;
+    letter-spacing: 1px;
+    font-weight: 300;
+    word-spacing: 10px;
+    margin-top: 5px;
+    background-color:  #c6c6c6;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    color:black;
+}
+
+ a:hover {
+    opacity: 0.5;
+ }
+
+#login-button:hover {
+   color: white;
+   background-color:black;
+   opacity: 0.5;
+ }
+ img {
+    display: block;
+    width: 30%;
+    height: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 10px;
+ }
+img:hover {
+    opacity: 0.9;
+    transform: scale(0.8) rotate(340deg);
+}
+
+ #learn_more {
+    display: block;
+    width: 30%;
+    height: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 10px;
+    font-size: 30px;
+    text-align: center;
+    letter-spacing: 1px;
+    font-weight: 300;
+    background-color:  #c6c6c6;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    color:black;
+ }
+
+#learn_more:hover {
+    color: white;
+    background-color:black;
+    opacity: 0.5;
+ }
+
+ @media screen and (max-width:440px) and (max-height: 956px) {
+    nav {
+        word-spacing: 5px;
+    }
+   
+    img {
+        margin-top: 30px;
+        width: 80%;
+        height: 90%;
+    }
+ }
+ #learn_more {
+    margin-top: 30px;
+    margin-bottom: 30px;
+    margin-left: auto;
+    margin-right: auto;
+ }
