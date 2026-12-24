@@ -11,4 +11,7 @@
 <br>
 <br>
 <p>Abaixo temos a foto versão atual da landing page em execução na versão Mobile</p>
-
+<div align="center">
+<img src="https://github.com/G-00-G/zoe-pet/blob/main/Screenshot_ZoePetMobile.png?raw=true"/>
+</div>
+<p>O site ainda precisa de muito trabalho, mas aos poucos faremos nossas atualizações e melhorias para tornar o site mais funcional</p>
